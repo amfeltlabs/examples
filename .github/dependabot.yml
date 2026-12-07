@@ -8,6 +8,9 @@ updates:
       github-actions:
         patterns: ["*"]
         update-types: ["minor", "patch"]
+      github-actions-major:
+        patterns: ["*"]
+        update-types: ["major"]
     commit-message:
       # Dependabot capitalizes "Bump" (seen here with this "ci" prefix, and from the npm
       # updater with a "chore(deps-dev)" prefix in stack 5f760bd), and subject-case rejects
@@ -24,5 +27,8 @@ updates:
       npm:
         patterns: ["*"]
         update-types: ["minor", "patch"]
+      npm-major:
+        patterns: ["*"]
+        update-types: ["major"]
     commit-message:
       prefix: "chore"
