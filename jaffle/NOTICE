@@ -6,8 +6,8 @@ What the data is
 The Jaffle Shop corpus this directory ships is derived from a run made by the maintainers
 of this repository, once, on 2026-09-24, by
 running jafgen 0.4.14 (the jaffle shop generator, github.com/dbt-labs/jaffle-shop-generator,
-tag v0.4.14) as `jafgen 1 --pre raw`. The run's first calendar quarter was then cut out by
-derive/trim.py, and the later steps of the derivation chain in PROVENANCE move it in time,
+tag v0.4.14) as `jafgen 1 --pre raw`. The trim step in derive/trim.py kept the run's first three months, and
+the later steps of the derivation chain in PROVENANCE move it in time,
 make it European and add addresses. PROVENANCE records the exact run, the trim rule and
 the chain. Apart from those later steps, every row is a row of that run's output, byte for
 byte; the trim only leaves rows out.

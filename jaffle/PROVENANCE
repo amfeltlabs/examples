@@ -1,7 +1,7 @@
 # Where the Jaffle Shop corpus came from.
 #
 # The corpus was made in two steps, both on 2026-09-24: ONE run of jafgen wrote a full
-# year of data, and derive/trim.py cut that year down to its first calendar quarter. The
+# year of data, and derive/trim.py cut that year down to its first three months. The
 # full-year files are not committed. They are archived as the asset
 # jaffle-fullyear-jafgen-0.4.14.tar.gz (sha256 bd37c5d94a332ea93f6e24ce4f5b5f94b70f189f
 # 4ec5e31e6f32b3333e15568b) of the release corpus/jaffle-fullyear-2026-09-24 of this
@@ -103,7 +103,7 @@
 # THE DERIVATION CHAIN
 #
 #   1. archive              jaffle-fullyear-jafgen-0.4.14.tar.gz, the one generation run
-#   2. derive/trim.py       the first calendar quarter of orders and what they reference
+#   2. derive/trim.py       the first three months of orders and what they reference
 #                           (this step; checked by derive/reproduce.sh)
 #   3. derive/shift.py      moves every timestamp forward by 2,555 days (365 weeks) and gives
 #                           the files their published names (this step;
